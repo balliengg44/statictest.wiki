@@ -3,4 +3,7 @@
 https://memorynotfound.com/adding-static-resources-css-javascript-images-thymeleaf/
 https://stackoverflow.com/questions/46931461/how-can-i-use-a-custom-tag-library-with-thymeleaf-and-spring-boot
 
+https://o7planning.org/en/10179/java-desktop-application-programming-using-swt
+
+
 thymeleaf dialect, fragment
