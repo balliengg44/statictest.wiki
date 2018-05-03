@@ -7,4 +7,6 @@ https://o7planning.org/en/10179/java-desktop-application-programming-using-swt
 
 http://www.vogella.com/tutorials/EclipseJFaceTable/article.html
 
+http://www.codejava.net/coding/10-java-core-best-practices-every-java-programmer-should-know
+
 thymeleaf dialect, fragment
