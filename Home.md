@@ -9,4 +9,6 @@ http://www.vogella.com/tutorials/EclipseJFaceTable/article.html
 
 http://www.codejava.net/coding/10-java-core-best-practices-every-java-programmer-should-know
 
+https://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/#tutorial
+
 thymeleaf dialect, fragment
