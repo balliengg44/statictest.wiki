@@ -14,4 +14,6 @@ http://www.codejava.net/coding/10-java-core-best-practices-every-java-programmer
 
 https://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/#tutorial
 
+https://medium.com/commencis/web-push-notifications-with-service-workers-cf6ec8005a6c
+
 thymeleaf dialect, fragment
