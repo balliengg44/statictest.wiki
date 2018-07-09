@@ -16,4 +16,6 @@ https://eclipsesource.com/blogs/tutorials/getting-started-with-EMF-Forms/#tutori
 
 https://medium.com/commencis/web-push-notifications-with-service-workers-cf6ec8005a6c
 
+https://github.com/jayantak/DynamicFormBuilder
+
 thymeleaf dialect, fragment
