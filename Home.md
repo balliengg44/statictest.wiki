@@ -18,4 +18,6 @@ https://medium.com/commencis/web-push-notifications-with-service-workers-cf6ec80
 
 https://github.com/jayantak/DynamicFormBuilder
 
+https://github.com/RedFroggy/angular-spring-dynamic-form
+
 thymeleaf dialect, fragment
