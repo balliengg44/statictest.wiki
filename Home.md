@@ -22,4 +22,6 @@ https://github.com/RedFroggy/angular-spring-dynamic-form
 
 http://farenda.com/spring/find-annotated-classes/
 
+http://blog.kaczmarzyk.net/2015/01/04/loading-view-templates-from-database-with-thymeleaf/
+
 thymeleaf dialect, fragment
