@@ -20,4 +20,6 @@ https://github.com/jayantak/DynamicFormBuilder
 
 https://github.com/RedFroggy/angular-spring-dynamic-form
 
+http://farenda.com/spring/find-annotated-classes/
+
 thymeleaf dialect, fragment
