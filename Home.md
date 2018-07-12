@@ -24,4 +24,6 @@ http://farenda.com/spring/find-annotated-classes/
 
 http://blog.kaczmarzyk.net/2015/01/04/loading-view-templates-from-database-with-thymeleaf/
 
+https://medium.com/@gustavo.ponce.ch/spring-boot-spring-mvc-spring-security-mysql-a5d8545d837d
+
 thymeleaf dialect, fragment
