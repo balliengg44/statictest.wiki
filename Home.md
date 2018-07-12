@@ -26,4 +26,6 @@ http://blog.kaczmarzyk.net/2015/01/04/loading-view-templates-from-database-with-
 
 https://medium.com/@gustavo.ponce.ch/spring-boot-spring-mvc-spring-security-mysql-a5d8545d837d
 
+https://getbootstrap.com/docs/4.0/components/navbar/
+
 thymeleaf dialect, fragment
