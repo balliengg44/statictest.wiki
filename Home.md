@@ -32,4 +32,6 @@ https://github.com/reactstrap/reactstrap
 
 https://nativebase.io/
 
+https://js.devexpress.com
+
 thymeleaf dialect, fragment
